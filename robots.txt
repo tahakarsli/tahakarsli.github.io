@@ -18,4 +18,4 @@ User-agent: Amazonbot
 User-agent: *
 Allow: /
 
-Sitemap: https://tahakarsli.github.io/contrail/sitemap.xml
+Sitemap: https://travelmap3d.com/sitemap.xml
