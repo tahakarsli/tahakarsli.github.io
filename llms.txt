@@ -1,0 +1,39 @@
+# Travel Map: 3D Video Animator
+
+> An iPhone app that turns a person's trips into a short map video: a plane, car, train or boat moves between the stops over a 3D Earth, each city is named and the distance counts up. It finds the trips from the place and date of the photos on the phone, or the person types the stops. Made by Taha Karslı, an independent developer.
+
+- Status (in the App Store or not yet): the first lines of https://tahakarsli.github.io/contrail/llms.txt
+- Works on: iPhone with iOS 26 or later. No Android version.
+- Output: 9:16, 1:1 or 16:9 video of 15, 22 or 30 seconds, by day or by night, with or without photos, with sound
+- Price: free to download, make and watch. Saving a clean copy in 4K is a purchase (yearly, lifetime or a single film)
+- Privacy: photos are read on the phone and never uploaded; no account; no adverts
+- It does not read GPX files and does not record GPS tracks
+- Free without the app: a route map maker in the browser, https://tahakarsli.github.io/contrail/route-map/ (total distance, countries, animated map, embed code)
+
+## Pages
+
+- [Travel Map](https://tahakarsli.github.io/contrail/): what the app does
+- [Route map maker](https://tahakarsli.github.io/contrail/route-map/): type stops, get distance, countries and a moving map to share or embed
+- [Banner for websites](https://tahakarsli.github.io/contrail/banner/): one line that shows iPhone visitors the app
+- [Support](https://tahakarsli.github.io/contrail/support/)
+- [Privacy policy](https://tahakarsli.github.io/contrail/privacy.html)
+
+## Guides
+
+- [How to make a travel map video on an iPhone](https://tahakarsli.github.io/contrail/guides/how-to-make-a-travel-map-video/): To make a travel map video on an iPhone, list your stops in order, put them into a map animation app, choose a vertical 9:16 shape and export. If your photos have location turned on, an app that reads them can find the stops for you; if you want to spend nothing, a browser route map and iOS screen recording also work.
+- [Travel wrapped: how to make your 2026 year in travel](https://tahakarsli.github.io/contrail/guides/travel-wrapped/): Travel wrapped is a recap of the places you went in a year, in the style of Spotify Wrapped, but no single service makes it for everyone. You build it from whatever recorded your year: your phone's photos, Google Maps Timeline, a flight tracker, or your booking emails, and then turn that list into a card or a map video.
+- [Travel map animation apps for iPhone, compared](https://tahakarsli.github.io/contrail/guides/travel-map-animation-apps/): For full control over the camera and map style, choose Mult.dev. For odd and funny vehicles, TravelBoast. For free HD exports with a watermark, TravelAnimator. For hiking and cycling tracks, MapAnim or Relive. For a whole year found in your own photos, our app, Travel Map, was made for that.
+- [TravelBoast alternatives: five other ways to animate a trip](https://tahakarsli.github.io/contrail/guides/travelboast-alternatives/): The closest alternative to TravelBoast is TravelAnimator, which works the same way with cars, planes and boats on a map and offers free HD exports with a watermark. If you want a more cinematic map, use Mult.dev; if you want your whole year without typing it, use Travel Map; if you don't want an app at all, use a browser route map.
+- [Mult.dev alternatives: what to use when it is too much, or too little](https://tahakarsli.github.io/contrail/guides/mult-dev-alternatives/): Mult.dev is hard to beat for control, so the right alternative depends on what bothers you: TravelAnimator for a free film with more places, MapAnim for a one-time price, and Travel Map if you want the trips found in your photos instead of building the route yourself.
+- [Flight route animation: five ways to show a plane flying on a map](https://tahakarsli.github.io/contrail/guides/flight-route-animation/): The quickest way to animate a flight route is a route map tool: type the two cities and a plane flies a curved line between them. For a video file on a phone use a map animation app, for a satellite fly-over use Google Earth Studio on a computer, and for a website use Mapbox or MapTiler code.
+- [How to see a map of everywhere you've been from your iPhone photos](https://tahakarsli.github.io/contrail/guides/map-of-places-from-iphone-photos/): Your iPhone already has this map. Open Photos, tap Library, tap the Sort and Filter button and choose Show Map; every photo that has a location appears where it was taken. Photos without a location don't show, and you can add one by hand.
+- [Google Maps year in review: where it went, and how to get yours](https://tahakarsli.github.io/contrail/guides/google-maps-year-in-review/): Google Maps has no year in review you can open on demand. Some people were emailed a recap of 2024 in January 2025, and we found no official one since. If Timeline was on during the year you can still see your cities and countries in the Google Maps app, and export the data from your phone.
+- [Can you use Google Earth Studio on a phone? What to use instead](https://tahakarsli.github.io/contrail/guides/google-earth-studio-on-a-phone/): No. Google says Earth Studio works with the desktop version of Google Chrome, on Mac and Windows, and access is approved by request. On a phone, use a map animation app for flights and routes, or record the screen of the Google Earth app for a fly-over of one place.
+- [How to make a travel map animation in CapCut](https://tahakarsli.github.io/contrail/guides/travel-map-in-capcut/): In CapCut, use a map picture as the main clip, add a plane picture as an overlay, and set one keyframe where it takes off and one where it lands. CapCut moves the plane between them. To make the line grow, place a second map that already has the line on top and uncover it with a moving mask.
+- [How far did I travel this year? How to add it up](https://tahakarsli.github.io/contrail/guides/how-far-did-i-travel/): To find how far you travelled in a year, write down every leg in order, including the trips home, and add up the distance of each. For flights use the great-circle distance between the airports. The free route map tool does this as you type and shows the total in km or miles.
+- [How to put an animated route map on your blog](https://tahakarsli.github.io/contrail/guides/embed-a-route-map-on-your-blog/): Type your stops into the route map tool, press Embed, and paste the code into an HTML block in your post. The map plays by itself, works on phones, needs no account or API key, and the stops are kept inside the code itself.
+- [Travel video size, length and safe zones for Reels, TikTok and Shorts](https://tahakarsli.github.io/contrail/guides/reels-size-length-safe-zone/): Make a travel video 1080 by 1920 pixels, which is 9:16, for Reels, TikTok and Shorts alike. On Reels, Meta's guide says to keep the top 14%, the bottom 35% and 6% at each side free of text, so on a 1080 by 1920 video everything worth reading belongs between 270 and 1,248 pixels from the top.
+
+## Everything in one file
+
+- [llms-full.txt](https://tahakarsli.github.io/contrail/llms-full.txt)
